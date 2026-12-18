@@ -1,0 +1,14 @@
+Column_Name,Description
+Event_ID,Unique identifier for each recorded event.
+User_ID,Unique identifier for a user.
+Session_ID,Identifier for one app visit/session by a user.
+Event_Timestamp,Date and time when the event occurred.
+Event_Date,Calendar date of the event.
+Event_Type,"Action performed, such as app_open, sign_up, feature_click, or subscription_purchase."
+Feature_Name,App screen or feature associated with the event.
+Device,Device family used by the user: Android or iOS.
+Operating_System,Operating system version recorded for the user.
+Country,User's country in this simulated dataset.
+Acquisition_Channel,Channel through which the user was acquired.
+Event_Value_USD,Purchase value for subscription_purchase events; zero for other events.
+Subscription_Plan,User plan label: Free or Premium. Premium indicates at least one simulated subscription purchase.

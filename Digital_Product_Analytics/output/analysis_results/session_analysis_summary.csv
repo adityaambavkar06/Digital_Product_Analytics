@@ -1,0 +1,8 @@
+Metric,Value
+Average Sessions Per User,1.67
+Average Events Per Session,4.81
+Highest Events Per Session,9.0
+Lowest Events Per Session,1.0
+Average Session Activity Span,18.93
+Longest Session Activity Span,53.0
+Shortest Session Activity Span,0.0
